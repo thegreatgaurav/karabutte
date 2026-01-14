@@ -12,6 +12,9 @@ import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { BrochurePage } from './pages/BrochurePage';
 import { JoinUsPage } from './pages/JoinUsPage';
+import { ProductsPage } from './pages/ProductsPage';
+import { TestimonialsPage } from './pages/TestimonialsPage';
+import { BlogsPage } from './pages/BlogsPage';
 
 function HomePage() {
   return (
@@ -54,6 +57,9 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/products" element={<ProductsPage />} />
+        <Route path="/testimonials" element={<TestimonialsPage />} />
+        <Route path="/blogs" element={<BlogsPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/brochure" element={<BrochurePage />} />
