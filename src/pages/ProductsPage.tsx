@@ -1,7 +1,7 @@
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { ChatWidget } from '../components/ChatWidget';
-import { ProductShowcase } from '../components/ProductShowcase';
+import { ProductsGrid } from '../components/ProductsGrid';
 import { ProductCarousel } from '../components/ProductCarousel';
 
 export function ProductsPage() {
@@ -26,8 +26,8 @@ export function ProductsPage() {
           </div>
         </section>
 
-        {/* Products Grid */}
-        <ProductShowcase />
+        {/* Products Grid with Filters and Sorting */}
+        <ProductsGrid />
 
         {/* Featured Products Carousel */}
         <ProductCarousel />
